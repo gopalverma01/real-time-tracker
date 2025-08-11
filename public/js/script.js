@@ -39,7 +39,7 @@ if (navigator.geolocation) {
             console.error(error);
             alert("Please allow location access for tracking to work.");
         },
-        { enableHighAccuracy: true, timeout: 5000, maximumAge: 0 }
+        { enableHighAccuracy: true, timeout: 4000, maximumAge: 0 }
     );
 } else {
     alert("Geolocation not supported");
